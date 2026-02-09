@@ -1,0 +1,443 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		95CB45DD2EE166BF00484FF4 /* StudentLeaveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45DC2EE166BF00484FF4 /* StudentLeaveApp.swift */; };
+		95CB45DF2EE166BF00484FF4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45DE2EE166BF00484FF4 /* ContentView.swift */; };
+		95CB45E12EE166C100484FF4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 95CB45E02EE166C100484FF4 /* Assets.xcassets */; };
+		95CB45E42EE166C100484FF4 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 95CB45E32EE166C100484FF4 /* Preview Assets.xcassets */; };
+		95CB45E62EE166C100484FF4 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45E52EE166C100484FF4 /* Persistence.swift */; };
+		95CB45E92EE166C100484FF4 /* StudentLeaveApp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45E72EE166C100484FF4 /* StudentLeaveApp.xcdatamodeld */; };
+		95CB45F22EE1689100484FF4 /*  ReasonType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45F12EE1689100484FF4 /*  ReasonType.swift */; };
+		95CB45F42EE168A600484FF4 /* LeaveRequest+Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45F32EE168A600484FF4 /* LeaveRequest+Helpers.swift */; };
+		95CB45F72EE168D400484FF4 /* LeaveViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45F62EE168D400484FF4 /* LeaveViewModel.swift */; };
+		95CB45FB2EE1692300484FF4 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45FA2EE1692300484FF4 /* DashboardView.swift */; };
+		95CB45FD2EE1693700484FF4 /* LeaveListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45FC2EE1693700484FF4 /* LeaveListView.swift */; };
+		95CB45FF2EE1694600484FF4 /* LeaveDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB45FE2EE1694600484FF4 /* LeaveDetailView.swift */; };
+		95CB46012EE1695800484FF4 /* ApplyLeaveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB46002EE1695800484FF4 /* ApplyLeaveView.swift */; };
+		95CB46032EE1696900484FF4 /* EditLeaveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB46022EE1696900484FF4 /* EditLeaveView.swift */; };
+		95CB46052EE1697600484FF4 /* LeaveCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB46042EE1697600484FF4 /* LeaveCardView.swift */; };
+		95CB46072EE1698500484FF4 /* CustomPieChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB46062EE1698500484FF4 /* CustomPieChart.swift */; };
+		95CB46092EE1699100484FF4 /* ToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB46082EE1699100484FF4 /* ToastView.swift */; };
+		95CB460B2EE169A200484FF4 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB460A2EE169A200484FF4 /* MainTabView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		95CB45D92EE166BF00484FF4 /* StudentLeaveApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudentLeaveApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		95CB45DC2EE166BF00484FF4 /* StudentLeaveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudentLeaveApp.swift; sourceTree = "<group>"; };
+		95CB45DE2EE166BF00484FF4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		95CB45E02EE166C100484FF4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		95CB45E32EE166C100484FF4 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		95CB45E52EE166C100484FF4 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		95CB45E82EE166C100484FF4 /* StudentLeaveApp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = StudentLeaveApp.xcdatamodel; sourceTree = "<group>"; };
+		95CB45F12EE1689100484FF4 /*  ReasonType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " ReasonType.swift"; sourceTree = "<group>"; };
+		95CB45F32EE168A600484FF4 /* LeaveRequest+Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LeaveRequest+Helpers.swift"; sourceTree = "<group>"; };
+		95CB45F62EE168D400484FF4 /* LeaveViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaveViewModel.swift; sourceTree = "<group>"; };
+		95CB45FA2EE1692300484FF4 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		95CB45FC2EE1693700484FF4 /* LeaveListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaveListView.swift; sourceTree = "<group>"; };
+		95CB45FE2EE1694600484FF4 /* LeaveDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaveDetailView.swift; sourceTree = "<group>"; };
+		95CB46002EE1695800484FF4 /* ApplyLeaveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplyLeaveView.swift; sourceTree = "<group>"; };
+		95CB46022EE1696900484FF4 /* EditLeaveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditLeaveView.swift; sourceTree = "<group>"; };
+		95CB46042EE1697600484FF4 /* LeaveCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaveCardView.swift; sourceTree = "<group>"; };
+		95CB46062EE1698500484FF4 /* CustomPieChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomPieChart.swift; sourceTree = "<group>"; };
+		95CB46082EE1699100484FF4 /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
+		95CB460A2EE169A200484FF4 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		95CB45D62EE166BF00484FF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		95CB45D02EE166BF00484FF4 = {
+			isa = PBXGroup;
+			children = (
+				95CB45DB2EE166BF00484FF4 /* StudentLeaveApp */,
+				95CB45DA2EE166BF00484FF4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		95CB45DA2EE166BF00484FF4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				95CB45D92EE166BF00484FF4 /* StudentLeaveApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		95CB45DB2EE166BF00484FF4 /* StudentLeaveApp */ = {
+			isa = PBXGroup;
+			children = (
+				95CB45F92EE1690E00484FF4 /* Views */,
+				95CB45F52EE168BF00484FF4 /* ViewModel */,
+				95CB45F02EE1687C00484FF4 /* Models */,
+				95CB45DC2EE166BF00484FF4 /* StudentLeaveApp.swift */,
+				95CB45DE2EE166BF00484FF4 /* ContentView.swift */,
+				95CB45E02EE166C100484FF4 /* Assets.xcassets */,
+				95CB45F82EE168F500484FF4 /* Persistence */,
+				95CB45E72EE166C100484FF4 /* StudentLeaveApp.xcdatamodeld */,
+				95CB45E22EE166C100484FF4 /* Preview Content */,
+			);
+			path = StudentLeaveApp;
+			sourceTree = "<group>";
+		};
+		95CB45E22EE166C100484FF4 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				95CB45E32EE166C100484FF4 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		95CB45F02EE1687C00484FF4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				95CB45F12EE1689100484FF4 /*  ReasonType.swift */,
+				95CB45F32EE168A600484FF4 /* LeaveRequest+Helpers.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		95CB45F52EE168BF00484FF4 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				95CB45F62EE168D400484FF4 /* LeaveViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		95CB45F82EE168F500484FF4 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				95CB45E52EE166C100484FF4 /* Persistence.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		95CB45F92EE1690E00484FF4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				95CB45FA2EE1692300484FF4 /* DashboardView.swift */,
+				95CB45FC2EE1693700484FF4 /* LeaveListView.swift */,
+				95CB45FE2EE1694600484FF4 /* LeaveDetailView.swift */,
+				95CB46002EE1695800484FF4 /* ApplyLeaveView.swift */,
+				95CB46022EE1696900484FF4 /* EditLeaveView.swift */,
+				95CB46042EE1697600484FF4 /* LeaveCardView.swift */,
+				95CB46062EE1698500484FF4 /* CustomPieChart.swift */,
+				95CB46082EE1699100484FF4 /* ToastView.swift */,
+				95CB460A2EE169A200484FF4 /* MainTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		95CB45D82EE166BF00484FF4 /* StudentLeaveApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 95CB45EC2EE166C100484FF4 /* Build configuration list for PBXNativeTarget "StudentLeaveApp" */;
+			buildPhases = (
+				95CB45D52EE166BF00484FF4 /* Sources */,
+				95CB45D62EE166BF00484FF4 /* Frameworks */,
+				95CB45D72EE166BF00484FF4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StudentLeaveApp;
+			productName = StudentLeaveApp;
+			productReference = 95CB45D92EE166BF00484FF4 /* StudentLeaveApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		95CB45D12EE166BF00484FF4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					95CB45D82EE166BF00484FF4 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = 95CB45D42EE166BF00484FF4 /* Build configuration list for PBXProject "StudentLeaveApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 95CB45D02EE166BF00484FF4;
+			productRefGroup = 95CB45DA2EE166BF00484FF4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				95CB45D82EE166BF00484FF4 /* StudentLeaveApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		95CB45D72EE166BF00484FF4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95CB45E42EE166C100484FF4 /* Preview Assets.xcassets in Resources */,
+				95CB45E12EE166C100484FF4 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		95CB45D52EE166BF00484FF4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95CB46032EE1696900484FF4 /* EditLeaveView.swift in Sources */,
+				95CB45E62EE166C100484FF4 /* Persistence.swift in Sources */,
+				95CB46072EE1698500484FF4 /* CustomPieChart.swift in Sources */,
+				95CB460B2EE169A200484FF4 /* MainTabView.swift in Sources */,
+				95CB46012EE1695800484FF4 /* ApplyLeaveView.swift in Sources */,
+				95CB46092EE1699100484FF4 /* ToastView.swift in Sources */,
+				95CB45FB2EE1692300484FF4 /* DashboardView.swift in Sources */,
+				95CB45E92EE166C100484FF4 /* StudentLeaveApp.xcdatamodeld in Sources */,
+				95CB45DF2EE166BF00484FF4 /* ContentView.swift in Sources */,
+				95CB45FD2EE1693700484FF4 /* LeaveListView.swift in Sources */,
+				95CB45F72EE168D400484FF4 /* LeaveViewModel.swift in Sources */,
+				95CB46052EE1697600484FF4 /* LeaveCardView.swift in Sources */,
+				95CB45DD2EE166BF00484FF4 /* StudentLeaveApp.swift in Sources */,
+				95CB45FF2EE1694600484FF4 /* LeaveDetailView.swift in Sources */,
+				95CB45F22EE1689100484FF4 /*  ReasonType.swift in Sources */,
+				95CB45F42EE168A600484FF4 /* LeaveRequest+Helpers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		95CB45EA2EE166C100484FF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		95CB45EB2EE166C100484FF4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		95CB45ED2EE166C100484FF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"StudentLeaveApp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bmiit.StudentLeaveApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		95CB45EE2EE166C100484FF4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"StudentLeaveApp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bmiit.StudentLeaveApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		95CB45D42EE166BF00484FF4 /* Build configuration list for PBXProject "StudentLeaveApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95CB45EA2EE166C100484FF4 /* Debug */,
+				95CB45EB2EE166C100484FF4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		95CB45EC2EE166C100484FF4 /* Build configuration list for PBXNativeTarget "StudentLeaveApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95CB45ED2EE166C100484FF4 /* Debug */,
+				95CB45EE2EE166C100484FF4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		95CB45E72EE166C100484FF4 /* StudentLeaveApp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				95CB45E82EE166C100484FF4 /* StudentLeaveApp.xcdatamodel */,
+			);
+			currentVersion = 95CB45E82EE166C100484FF4 /* StudentLeaveApp.xcdatamodel */;
+			path = StudentLeaveApp.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 95CB45D12EE166BF00484FF4 /* Project object */;
+}
